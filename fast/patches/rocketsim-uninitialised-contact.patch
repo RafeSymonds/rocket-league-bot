@@ -1,0 +1,19 @@
+diff --git a/libsrc/bullet3-3.24/BulletCollision/CollisionDispatch/btCollisionObject.h b/libsrc/bullet3-3.24/BulletCollision/CollisionDispatch/btCollisionObject.h
+index b5c3df6..5cab90e 100644
+--- a/libsrc/bullet3-3.24/BulletCollision/CollisionDispatch/btCollisionObject.h
++++ b/libsrc/bullet3-3.24/BulletCollision/CollisionDispatch/btCollisionObject.h
+@@ -129,10 +129,10 @@ public:
+ 
+ 	// ROCKETSIM CHANGE: Add custom info for special collision resolution
+ 	struct btSpecialResolveInfo {
+-		int m_numSpecialCollisions;
+-		btVector3 m_totalNormal;
+-		float m_totalDist;
+-		float m_restitution, m_friction;
++		int m_numSpecialCollisions = 0;
++		btVector3 m_totalNormal = btVector3(0, 0, 0);  // btVector3() leaves garbage, and GCC drops the zeroing of "= {}"
++		float m_totalDist = 0;
++		float m_restitution = 0, m_friction = 0;
+ 
+ 		btSpecialResolveInfo() = default;
+ 	};

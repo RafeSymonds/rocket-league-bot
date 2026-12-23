@@ -39,6 +39,9 @@ other jobs, so do not train there.
 - `bot/`: RLBot v5 package. `bot.py` imports `botboi` from its own folder
   (exported) or the repo root.
 - `bin/`: `setup`, `train`, `eval`, `export`, `test`.
+- `fast/`: 1v1-only PPO trainer on a batched C++ RocketSim environment. `engine.cpp`
+  reimplements 1v1 `obs.py`, `rewards.py`, `mutators.py`, and `env.py`, so change it
+  with them and rerun `fast/test_parity.py`. See `fast/README.md`.
 
 ## Working rules
 

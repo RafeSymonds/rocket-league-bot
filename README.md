@@ -10,6 +10,7 @@ and played in game through [RLBot v5](https://rlbot.org).
 | `bot/` | RLBot v5 bot (`bot.toml`, `bot.py`, match configs, Windows setup script) |
 | `bin/` | `setup`, `train`, `eval`, `export`, `test` |
 | `tests/` | pytest suite, including sim-vs-RLBot observation parity |
+| `fast/` | faster 1v1-only trainer on a C++ environment, with its results so far |
 | `runs/` | training output (gitignored): checkpoints, policy snapshots, `metrics.csv` |
 
 ## Setup (WSL2 + NVIDIA GPU)
